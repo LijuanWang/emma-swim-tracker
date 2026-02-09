@@ -32,8 +32,8 @@ export default function CorrelationChart({ swims, weights }) {
   const insight = calculateCorrelation(combined);
 
   return (
-    <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
-      <h3 className="text-lg font-semibold text-slate-800 mb-2">📊 Training vs Weight Correlation</h3>
+    <div className="glass rounded-2xl p-5">
+      <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-2">📊 Training vs Weight Correlation</h3>
       {insight && (
         <p className="text-sm text-slate-500 mb-4 bg-slate-50 rounded-lg p-3">
           💡 {insight}

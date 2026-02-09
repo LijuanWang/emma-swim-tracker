@@ -32,35 +32,37 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-swim-50 via-white to-sky-50">
-      <div className="w-full max-w-md">
-        <div className="text-center mb-8">
-          <div className="text-6xl mb-4">🏊</div>
-          <h1 className="text-3xl font-bold text-slate-800">Swim Tracker</h1>
-          <p className="text-slate-500 mt-2">Track performance, celebrate progress</p>
+    <div className="min-h-screen flex items-center justify-center px-4" style={{ background: 'linear-gradient(135deg, #e0f2fe 0%, #ede9fe 40%, #fce7f3 100%)' }}>
+      <div className="w-full max-w-sm">
+        <div className="text-center mb-10">
+          <div className="inline-flex items-center justify-center w-20 h-20 rounded-3xl bg-white/80 backdrop-blur shadow-lg shadow-swim-200/40 mb-6">
+            <span className="text-4xl">🏊</span>
+          </div>
+          <h1 className="text-2xl font-extrabold text-slate-800 tracking-tight">SwimTracker</h1>
+          <p className="text-slate-500 text-sm mt-1">Performance · Training · Progress</p>
         </div>
-        <form onSubmit={handleSubmit} className="bg-white rounded-2xl shadow-lg border border-slate-200 p-8">
+        <form onSubmit={handleSubmit} className="bg-white/80 backdrop-blur-xl rounded-2xl shadow-xl shadow-slate-200/40 border border-white/60 p-7">
           {error && (
-            <div className="mb-4 p-3 bg-red-50 text-red-700 rounded-lg text-sm">{error}</div>
+            <div className="mb-4 p-3 bg-red-50 text-red-600 rounded-xl text-sm font-medium">{error}</div>
           )}
-          <div className="mb-4">
-            <label className="block text-sm font-medium text-slate-600 mb-1">Username</label>
+          <div className="mb-5">
+            <label className="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">Username</label>
             <input
               type="text"
               value={username}
               onChange={e => setUsername(e.target.value)}
-              className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-swim-400 focus:border-swim-400 outline-none"
+              className="w-full px-4 py-3 bg-slate-50/80 border border-slate-200 rounded-xl text-sm focus:bg-white"
               placeholder="admin"
               required
             />
           </div>
           <div className="mb-6">
-            <label className="block text-sm font-medium text-slate-600 mb-1">Password</label>
+            <label className="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">Password</label>
             <input
               type="password"
               value={password}
               onChange={e => setPassword(e.target.value)}
-              className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-swim-400 focus:border-swim-400 outline-none"
+              className="w-full px-4 py-3 bg-slate-50/80 border border-slate-200 rounded-xl text-sm focus:bg-white"
               placeholder="••••••••"
               required
             />
@@ -68,12 +70,12 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3 bg-swim-600 text-white font-semibold rounded-xl hover:bg-swim-700 transition-colors disabled:opacity-50"
+            className="w-full py-3 bg-gradient-to-r from-swim-500 to-sky-500 text-white font-semibold rounded-xl hover:from-swim-600 hover:to-sky-600 shadow-lg shadow-swim-500/20 disabled:opacity-50 text-sm"
           >
-            {loading ? 'Signing in...' : 'Sign In'}
+            {loading ? 'Signing in…' : 'Sign In'}
           </button>
-          <p className="text-xs text-slate-400 text-center mt-4">
-            Default: admin / swimfast2024
+          <p className="text-[11px] text-slate-400 text-center mt-4">
+            admin · swimfast2024
           </p>
         </form>
       </div>

@@ -8,8 +8,8 @@ export default function WeightChart({ data }) {
   }));
 
   return (
-    <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
-      <h3 className="text-lg font-semibold text-slate-800 mb-4">⚖️ Weight Trend</h3>
+    <div className="glass rounded-2xl p-5">
+      <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">⚖️ Weight Trend</h3>
       <ResponsiveContainer width="100%" height={300}>
         <LineChart data={chartData} margin={{ top: 5, right: 20, left: 10, bottom: 5 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />

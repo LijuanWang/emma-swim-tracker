@@ -5,8 +5,8 @@ export function WeeklyVolumeChart({ data }) {
   const weeklyData = aggregateByWeek(data);
 
   return (
-    <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
-      <h3 className="text-lg font-semibold text-slate-800 mb-4">📊 Weekly Training Volume</h3>
+    <div className="glass rounded-2xl p-5">
+      <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">📊 Weekly Training Volume</h3>
       <ResponsiveContainer width="100%" height={300}>
         <BarChart data={weeklyData} margin={{ top: 5, right: 20, left: 10, bottom: 5 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
@@ -24,8 +24,8 @@ export function AttendanceChart({ data }) {
   const monthlyData = aggregateAttendanceByMonth(data);
 
   return (
-    <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
-      <h3 className="text-lg font-semibold text-slate-800 mb-4">📅 Monthly Attendance Rate</h3>
+    <div className="glass rounded-2xl p-5">
+      <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">📅 Monthly Attendance Rate</h3>
       <ResponsiveContainer width="100%" height={300}>
         <LineChart data={monthlyData} margin={{ top: 5, right: 20, left: 10, bottom: 5 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />

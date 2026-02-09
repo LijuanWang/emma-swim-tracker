@@ -24,8 +24,8 @@ export default function TimeChart({ meets, event, standards }) {
   const STANDARD_COLORS = { '3A': '#22c55e', '4A': '#3b82f6', 'Sectionals': '#f59e0b' };
 
   return (
-    <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
-      <h3 className="text-lg font-semibold text-slate-800 mb-4">📈 {event} — Time Progression</h3>
+    <div className="glass rounded-2xl p-5">
+      <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">📈 {event} — Time Progression</h3>
       <ResponsiveContainer width="100%" height={300}>
         <LineChart data={eventMeets} margin={{ top: 5, right: 20, left: 10, bottom: 5 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
@@ -79,8 +79,8 @@ export function PersonalBestChart({ meets, standards }) {
   });
 
   return (
-    <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
-      <h3 className="text-lg font-semibold text-slate-800 mb-4">🏆 Personal Bests</h3>
+    <div className="glass rounded-2xl p-5">
+      <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">🏆 Personal Bests</h3>
       <div className="space-y-3">
         {pbData.map(pb => {
           const std = standards?.[pb.event];

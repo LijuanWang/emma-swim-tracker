@@ -24,7 +24,7 @@ export default function MeetForm({ onSubmit, initialData, onCancel }) {
   const update = (field, value) => setForm(prev => ({ ...prev, [field]: value }));
 
   return (
-    <form onSubmit={handleSubmit} className="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+    <form onSubmit={handleSubmit} className="glass rounded-2xl p-6">
       <h3 className="text-lg font-semibold text-slate-800 mb-4">
         {initialData ? 'Edit Meet Result' : '➕ Log Meet Result'}
       </h3>

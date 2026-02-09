@@ -9,17 +9,28 @@ export const EVENTS = [
 export const STANDARD_LEVELS = ['3A', '4A', 'Sectionals'];
 
 export const BADGE_COLORS = {
-  '3A': 'bg-green-100 text-green-800 border-green-300',
-  '4A': 'bg-blue-100 text-blue-800 border-blue-300',
-  'Sectionals': 'bg-amber-100 text-amber-800 border-amber-300',
+  '3A': 'bg-emerald-50 text-emerald-700 border-emerald-200',
+  '4A': 'bg-blue-50 text-blue-700 border-blue-200',
+  'Sectionals': 'bg-amber-50 text-amber-700 border-amber-200',
 };
 
-export const NAV_LINKS = [
-  { href: '/', label: 'Dashboard', icon: '🏠' },
-  { href: '/emma/meets', label: 'Meet Results', icon: '🏊' },
-  { href: '/emma/standards', label: 'Standards', icon: '🏅' },
-  { href: '/emma/growth', label: 'Growth', icon: '📏' },
-  { href: '/emma/training', label: 'Training', icon: '📋' },
-  { href: '/my/swims', label: 'My Swims', icon: '🏊‍♂️' },
-  { href: '/my/weight', label: 'My Weight', icon: '⚖️' },
+export const NAV_SECTIONS = [
+  {
+    label: "Emma's",
+    links: [
+      { href: '/emma/meets', label: 'Meets', icon: '🏊' },
+      { href: '/emma/standards', label: 'Standards', icon: '🏅' },
+      { href: '/emma/growth', label: 'Growth', icon: '📏' },
+      { href: '/emma/training', label: 'Training', icon: '📋' },
+    ],
+  },
+  {
+    label: 'Mine',
+    links: [
+      { href: '/my/swims', label: 'Swims', icon: '🏊‍♂️' },
+      { href: '/my/weight', label: 'Weight', icon: '⚖️' },
+    ],
+  },
 ];
+
+export const NAV_LINKS = NAV_SECTIONS.flatMap(s => s.links);
